@@ -83,7 +83,7 @@ export const DEFAULTS = {
   "titleRadius": 0.05,
   "titleSpeed": 3.5,
   "background": "#fff",
-  "backgroundDark": "#1c1b19",
+  "backgroundDark": "#121212",
   "colors": [
     "#2f7d5b",
     "#8a5a1c",
