@@ -16,13 +16,13 @@ layout: none
 class: h-full flex flex-col justify-center
 ---
 
-<div class="align-center lh-30 text-center text-8xl word-spacing-6 font-light">et si vos outils <br/> faisaient un peu <br/>plus pour vous ?</div>
+<div class="align-center lh-30 text-center text-8xl word-spacing-6 font-light">Et si vos outils <br/> faisaient un peu <br/>plus pour vous ?</div>
 
 ---
 layout: section
 ---
 
-# Vous vous battez contre vos outils
+<AutoFitText modelValue="Vous vous battez contre vos outils"/>
 
 ---
 layout: image
@@ -45,7 +45,7 @@ layout: image-right
 image: /ncis-keyboard.gif
 ---
 
-<div class="text-4xl text-black font-bold bg-white p-8 -ml-10 my-40 rounded-xl border-black border-3">Deux secondes,<br/>je partage mon écran</div>
+<div class="text-4xl text-black font-bold bg-white p-8 -ml-10 my-40 rounded-xl border-black border-3">Attends,<br/>je partage mon écran</div>
 
 ---
 layout: image
@@ -53,7 +53,7 @@ image: /david-goodenough.jpg
 backgroundSize: 60%
 ---
 
-<h1 class="text-black dark:text-white text-4xl">...et c'est pas si grave</h1>
+<h1 class="text-black dark:text-white text-4xl">...et c'est sûrement ok</h1>
 
 ---
 layout: section
@@ -107,7 +107,7 @@ transition: slide-up
 clicks: 3
 ---
 
-<Notify :at="3" author="Arthur Gaudard" app-name="Slack" msg="👋 T'as une minute ? un peu urgnet" />
+<Notify :at="3" author="Arthur Gaudard" app-name="Slack" msg="👋 T'as une minute ? c'est un peu urgnet" />
 
 <div class="flex gap-8 justify-center">
   <div 
@@ -172,7 +172,7 @@ class: "flex flex-col justify-center h-full"
 
 <v-switch transition="true">
   <template #1>
-    <div class="text-4xl text-black font-bold bg-white p-8 rounded-xl border-black border-3"><em class="text-blue-800">quickshell</em> prend pas un peu trop de RAM ?</div>
+    <div class="text-4xl text-black font-bold bg-white p-8 rounded-xl border-black border-3"><em class="text-blue-800">quickshell</em> prendrait pas un peu trop de RAM ?</div>
   </template>
 </v-switch>
 
@@ -206,7 +206,7 @@ layout: none
   me-avatar="/jules-avatar.png"
   contact-avatar="/linkedin-avatar.jpg"
   :messages="[
-    { from: 'contact', text: '👋 T\'as une minute ? un peu urgnet', ago: 4 },
+    { from: 'contact', text: '👋 T\'as une minute ? c\'est un peu urgnet', ago: 4 },
     { from: 'contact', text: 'T\'es là ?', ago: 1 },
   ]"
 />
@@ -223,7 +223,7 @@ layout: center
 ---
 
 <v-switch transition="true">
-  <template #1-4><span class="text-4xl text-blue-800">tâches répétitives identiques</span></template>
+  <template #1-4><span class="text-4xl text-blue-800">tâches répétitives</span></template>
   <template #2-4>
     <div class="text-2xl">les snippets à la rescousse</div>
     <div class="flex flex-col mx-auto my-1 h-70 w-100 border-gray-500 border-2 bg-black rounded-xl p-4 shadow-xl">
@@ -305,8 +305,8 @@ clicks: 1
 ---
 
 <SearchPrompt :prompts="[
-  { prefix: 'quelle alternative à', tools: ['figma', 'macos', 'vscode', 'gmail', 'chrome', 'notion', 'alt-tab', 'copier-coller'] },
-  { prefix: 'quel est l\'ancêtre de', tools: ['git', 'vim', 'herdr', 'vscode', 'tmux', 'markdown', 'slack', 'docker'] },
+  { prefix: 'alternative à', tools: ['figma', 'macos', 'vscode', 'gmail', 'chrome', 'notion', 'alt-tab', 'copier-coller'] },
+  { prefix: 'ancêtre de', tools: ['git', 'vim', 'herdr', 'vscode', 'tmux', 'markdown', 'slack', 'docker'] },
 ]" />
 
 <!--
@@ -326,13 +326,13 @@ Partagez vos réflexions : prenez un café avec vos collègues pour en parler, i
 layout: center
 ---
 
-<div class="lh-30 text-center text-8xl word-spacing-6 font-light">Et si vos outils <br/> travaillaient enfin <br/> pour vous ?</div>
+<div class="lh-30 text-center text-8xl word-spacing-6 font-light">Et si vos outils <br/> faisaient un peu <br/>plus pour vous ?</div>
 
 ---
 layout: two-cols-header
 ---
 
-<AutoFitText :max="40" modelValue="Et si vos outils travaillaient enfin pour vous ?"/>
+<AutoFitText :max="40" modelValue="Et si vos outils faisaient un peu plus pour vous ?"/>
 <AutoFitText :max="30" modelValue="- Jules Poissonnet"/>
 
 ::left::

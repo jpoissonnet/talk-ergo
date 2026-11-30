@@ -63,8 +63,8 @@ onUnmounted(() => clearInterval(timer))
     </div>
 
     <div class="buttons">
-      <span>Search elsewhere</span>
-      <span>I'm Feeling Curious</span>
+      <span>Rechercher (ailleurs)</span>
+      <span>J'ai pas de chance</span>
     </div>
   </div>
 </template>
