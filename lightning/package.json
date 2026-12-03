@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "build": "slidev build --base /ergo/ --out dist/ergo",
-    "dev": "slidev",
+    "dev": "espanso service restart && slidev",
     "export": "slidev export",
     "prune:article": "bun scripts/prune-article.ts",
     "deploy": "bun run build && wrangler deploy"
