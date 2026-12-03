@@ -22,7 +22,7 @@ class: h-full flex flex-col justify-center
 layout: section
 ---
 
-<AutoFitText modelValue="Vous vous battez contre vos outils"/>
+<AutoFitText modelValue="Vous subissez vos outils"/>
 
 ---
 layout: image
@@ -53,7 +53,7 @@ image: /david-goodenough.jpg
 backgroundSize: 60%
 ---
 
-<h1 class="text-black dark:text-white text-4xl">...et c'est sûrement ok</h1>
+<h1 class="text-black dark:text-white text-4xl">...et en vrai c'est ok</h1>
 
 ---
 layout: section
@@ -240,12 +240,12 @@ layout: center
   <template #3>
     <div class="text-4xl text-black font-bold bg-white p-4 rounded-xl border-black border-3 text-2xl text-center">m6web/bedrock_squad_web</div>
   </template>
-  <template #4-7><span class="text-4xl text-red-800">distractions et interruptions</span></template>
+  <template #4-7><span class="text-4xl text-red-800">distractions futiles</span></template>
   <template #5-7>
     <img src="/menu-bar-long.png" class="w-full my-8" />
   </template>
   <template #6><img src="/menu-bar-short.png" class="w-full" /></template>
-  <template #7-10><span class="text-4xl text-green-800">l'info toujours sous les yeux</span></template>
+  <template #7-10><span class="text-4xl text-green-800">l'info toujours à portée d'œil</span></template>
   <template #8-10><img src="/notion-calendar.png" class="my-10 w-full" /></template>
   <template #9><img src="/quickshell.png" class="w-full" /></template>
 </v-switch>
@@ -273,7 +273,7 @@ clicks: 4
 
 <div class="h-full flex flex-col justify-center text-center">
   <div class="text-7xl font-800 text-blue-700 dark:text-blue-400">Clé en main</div>
-  <div v-click="1" class="text-5xl mt-10">🧳 Voyage tout compris</div>
+  <AutoFitText v-click="1" class="text-5xl mt-10" modelValue="🛳️ Croisière all-inclusive"/>
   <div v-click="3" class="text-5xl mt-6 flex items-center justify-center gap-3"><img src="/jetbrains.svg" class="h-[1.1em]" alt="" /> JetBrains IDE</div>
 </div>
 
@@ -287,13 +287,14 @@ clicks: 4
 
 ---
 layout: center
+clicks: 1
 ---
 
-<div class="text-7xl font-800 text-center absolute top-10 inset-x-0">🔄 Petit à petit</div>
+<div class="text-7xl font-800 text-center absolute top-10 inset-x-0">🔄 On y va par étapes</div>
 
 <img src="/enough.gif" alt="" class="h-1/2 object-contain absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
 <p class="text-2xl text-gray-500 absolute bottom-12 left-14">Ralph Ammer – Is it good enough? is the wrong question</p>
-<img src="/ralph-ammer-qr.svg" alt="QR code vers l'article" class="absolute bottom-4 right-4 w-32 bg-white" />
+<img v-motion :click-1="{ scale: 0.5 }" :enter="{ scale: 1}" src="/ralph-ammer-qr.svg" alt="QR code vers l'article" class="absolute bottom-4 right-4 w-32 bg-white" />
 
 <!--
 https://ralphammer.com/is-it-good-enough-is-the-wrong-question/
@@ -306,7 +307,7 @@ clicks: 1
 
 <SearchPrompt :prompts="[
   { prefix: 'alternative à', tools: ['figma', 'macos', 'vscode', 'gmail', 'chrome', 'notion', 'alt-tab', 'copier-coller'] },
-  { prefix: 'ancêtre de', tools: ['git', 'vim', 'herdr', 'vscode', 'tmux', 'markdown', 'slack', 'docker'] },
+  { prefix: `c'est quoi l'ancêtre de`, tools: ['git', 'vim', 'herdr', 'vscode', 'tmux', 'markdown', 'slack', 'docker'] },
 ]" />
 
 <!--
